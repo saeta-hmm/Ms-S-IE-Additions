@@ -1,0 +1,12 @@
+{
+  "itemGroup.mssieads": "Ms S's IE Additions",
+
+  "mssieads.configuration.title": "Ms S's IE Additions Configs",
+  "mssieads.configuration.section.mssieads.common.toml": "Ms S's IE Additions Configs",
+  "mssieads.configuration.section.mssieads.common.toml.title": "Ms S's IE Additions Configs",
+
+
+  "block.mssieads.improved_workbench" : "Improved Workbench",
+
+  "mssieads.improved_workbench.ui.search": "search"
+}
