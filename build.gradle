@@ -122,7 +122,7 @@ configurations {
 
 dependencies {
 
-    implementation("dev.saeta.handbaglib:handbaglib:1.0.0")
+    implementation("curse.maven:handbaglib-1906952:${project.handbaglib_file_id}")
 
     implementation("curse.maven:immersive-engineering-231951:${project.immersiveengineering_file_id}")
 
